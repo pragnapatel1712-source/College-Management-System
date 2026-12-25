@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="theme-color" content="#102a43">
+	<meta name="description" content="R.N.G. Patel Institude of Technology student registration and college management portal.">
+	<title>R.N.G. Patel Institute of Technology | College Management System</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="site-header">
+		<a class="brand" href="#home" aria-label="R.N.G. Patel Institude of Technology home">
+			<span class="brand-mark" aria-hidden="true"></span>
+			<span><strong> R.N.G.Patel Institude of Technology</strong><small> College Management System</small></span>
+		</a>
+		<nav aria-label="Main navigation">
+			<a href="#home">Home</a>
+			<a href="#about">About</a>
+			<a href="#students">Students</a>
+			<a href="#courses">Courses</a>
+			<a href="#contact">Contact</a>
+		</nav>
+	</header>
+
+	<main>
+		<section id="home" class="hero">
+			<div class="hero-content">
+				<span class="eyebrow"><span class="eyebrow-dot"></span> YOUR FUTURE STARTS HERE</span>
+				<h1>Welcome to<br><span>R.N.G.Patel Institude of Technology</span></h1>
+				<p>Learn today. Lead tomorrow. Find your place in a community built for curious minds and bold ideas.</p>
+				<a class="btn btn-primary" href="#students">Manage Students <span aria-hidden="true">→</span></a>
+			</div>
+			<div class="hero-art" aria-hidden="true">
+				<div class="hero-orbit orbit-one"></div>
+				<div class="hero-orbit orbit-two"></div>
+				<div class="hero-cap">✦</div>
+				<div class="hero-caption"><strong>Knowledge opens doors.</strong><span>Make your next move count.</span></div>
+			</div>
+			<div class="hero-bottom"><span>GUJARAT, INDIA</span><span>EST. FOR THE NEXT GENERATION</span></div>
+		</section>
+
+		<section id="about" class="section about-section">
+			<div class="section-heading">
+				<span class="eyebrow">A PLACE TO GROW</span>
+				<h2>Education with<br><span>purpose.</span></h2>
+			</div>
+			<div class="about-copy">
+				<p>R.N.G.Patel Institude of Technology provides quality education and helps students build a successful future. We focus on knowledge, skills and innovation.</p>
+				<div class="stat-row">
+					<div><strong>4</strong><span>career-focused branches</span></div>
+					<div><strong>1</strong><span>community, endless possibilities</span></div>
+				</div>
+			</div>
+		</section>
+
+		<section id="students" class="section students-section">
+			<div class="section-title-row">
+				<div><span class="eyebrow">STUDENT PORTAL</span><h2>Student registration</h2></div>
+				<span class="section-index">01 / STUDENTS</span>
+			</div>
+			<div class="student-layout">
+				<form id="studentForm" class="student-form">
+					<div class="form-intro"><span class="form-icon" aria-hidden="true">＋</span><div><h3>Add a student</h3><p>Enter the details to add a student to the directory.</p></div></div>
+					<label for="name">Student name</label>
+					<input id="name" name="name" type="text" placeholder="e.g. Aanya Patel" autocomplete="name" maxlength="80" required>
+					<label for="enrollment">Enrollment number</label>
+					<input id="enrollment" name="enrollment" type="text" placeholder="e.g. 250840116001" maxlength="30" required>
+					<label for="email">Email address</label>
+					<input id="email" name="email" type="email" placeholder="name@gmail.com" autocomplete="email" maxlength="120" required>
+					<label for="branch">Branch</label>
+					<select id="branch" name="branch" required>
+						<option value="">Select a branch</option>
+						<option>Information Technology</option>
+						<option>Computer Engineering</option>
+						<option>Mechanical Engineering</option>
+						<option>Civil Engineering</option>
+					</select>
+					<label for="semester">Semester</label>
+					<input id="semester" name="semester" type="number" placeholder="Choose 1–8" min="1" max="8" required>
+					<button class="btn btn-dark" type="submit">Add student <span aria-hidden="true">↗</span></button>
+					<p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+				</form>
+
+				<div class="directory">
+					<div class="directory-heading"><div><span class="eyebrow">THE DIRECTORY</span><h3>Student details</h3></div><span id="studentCount" class="count-badge">0 students</span></div>
+					<label class="search-wrap" for="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search by name, enrollment, branch..." autocomplete="off"><kbd>/</kbd></label>
+					<div class="table-container">
+						<table>
+							<thead><tr><th>Name</th><th>Enrollment</th><th>Email</th><th>Branch</th><th>Semester</th><th><span class="sr-only">Action</span></th></tr></thead>
+							<tbody id="studentList"></tbody>
+						</table>
+					</div>
+					<p class="privacy-note"><span aria-hidden="true">●</span> Student records are saved in this browser.</p>
+				</div>
+			</div>
+		</section>
+
+		<section id="courses" class="section courses-section">
+			<div class="section-title-row">
+				<div><span class="eyebrow">FIND YOUR FIELD</span><h2>Built around<br>what’s next.</h2></div>
+				<p class="section-description">Explore disciplines that turn your curiosity into practical skills and real-world impact.</p>
+			</div>
+			<div class="courses">
+				<article class="course-card"><span class="course-number">01</span><span class="course-symbol" aria-hidden="true"></span><h3>Information<br>Technology</h3><p>Learn programming and technology.</p><a href="#students" aria-label="Register for Information Technology">Explore <span aria-hidden="true">↗</span></a></article>
+				<article class="course-card"><span class="course-number">02</span><span class="course-symbol" aria-hidden="true"></span><h3>Computer<br>Engineering</h3><p>Learn computer systems and software.</p><a href="#students" aria-label="Register for Computer Engineering">Explore <span aria-hidden="true">↗</span></a></article>
+				<article class="course-card"><span class="course-number">03</span><span class="course-symbol" aria-hidden="true"></span><h3>Mechanical<br>Engineering</h3><p>Learn machines and manufacturing.</p><a href="#students" aria-label="Register for Mechanical Engineering">Explore <span aria-hidden="true">↗</span></a></article>
+				<article class="course-card"><span class="course-number">04</span><span class="course-symbol" aria-hidden="true"></span><h3>Civil<br>Engineering</h3><p>Shape the places and spaces of tomorrow.</p><a href="#students" aria-label="Register for Civil Engineering">Explore <span aria-hidden="true">↗</span></a></article>
+			</div>
+		</section>
+
+		<section id="contact" class="contact-section">
+			<div><span class="eyebrow">LET’S CONNECT</span><h2>Your next chapter<br>starts with a hello.</h2></div>
+			<div class="contact-details">
+				<a href="mailto:rngpatel@gmail.com">rngpatel@gmail.com <span aria-hidden="true">↗</span></a>
+				<a href="tel:+919876543210">+91 98765 43210 <span aria-hidden="true">↗</span></a>
+				<p>Gujarat, India</p>
+			</div>
+		</section>
+	</main>
+
+	<footer><a class="footer-brand" href="#home">R.N.G.<span>.</span></a><p>© 2026 R.N.G. patel College. All rights reserved.</p><a href="#home">Back to top ↑</a></footer>
+	<script src="script.js"></script>
+</body>
+</html>
